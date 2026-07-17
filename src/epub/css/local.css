@@ -50,3 +50,7 @@ table td:nth-child(2){
 table td:nth-child(3){
 	text-align: center;
 }
+
+.telegram{
+	font-variant: all-small-caps;
+}
