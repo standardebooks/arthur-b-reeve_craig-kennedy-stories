@@ -2,8 +2,8 @@
 <package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="se: https://standardebooks.org/vocab/1.0 rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
 	<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
 		<dc:identifier id="uid">https://standardebooks.org/ebooks/arthur-b-reeve/craig-kennedy-stories</dc:identifier>
-		<dc:date>1900-01-01T00:00:00Z</dc:date>
-		<meta property="dcterms:modified">1900-01-01T00:00:00Z</meta>
+		<dc:date>2026-07-17T19:46:36Z</dc:date>
+		<meta property="dcterms:modified">2026-07-17T19:46:36Z</meta>
 		<dc:rights>The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).</dc:rights>
 		<meta property="rdf:type">http://schema.org/Book</meta>
 		<dc:publisher id="publisher">Standard Ebooks</dc:publisher>
@@ -50,18 +50,20 @@
 		<meta property="collection-type" refines="#collection-1">series</meta>
 		<meta id="collection-2" property="belongs-to-collection">Haycraft-Queen Cornerstones</meta>
 		<meta property="collection-type" refines="#collection-2">set</meta>
-		<meta property="schema:hasPart" refines="#collection-2" id="collection-2-entry-1">schema:hasPart</meta>
+		<meta id="collection-2-entry-1" property="schema:hasPart" refines="#collection-2">schema:hasPart</meta>
 		<meta property="rdf:type" refines="#collection-2-entry-1">http://schema.org/CreativeWork</meta>
 		<meta property="schema:name" refines="#collection-2-entry-1">The Silent Bullet</meta>
 		<dc:description id="description">A collection of short stories starring Craig Kennedy, scientific detective.</dc:description>
 		<meta id="long-description" property="se:long-description" refines="#description">
-			LONG_DESCRIPTION
+			&lt;p&gt;&lt;a href="https://standardebooks.org/collections/craig-kennedy"&gt;Craig Kennedy&lt;/a&gt; is not just a highly intelligent chemist and scientist—he’s also a detective for hire who uses his training and laboratory full of advanced gadgets to solve crimes.&lt;/p&gt;
+			&lt;p&gt;Much like his predecessor, &lt;a href="https://standardebooks.org/collections/sherlock-holmes"&gt;Sherlock Holmes&lt;/a&gt;, Kennedy’s stories are narrated by his faithful sidekick: newspaper reporter Walter Jameson. Together they travel New York and the world to use the power of science and technology to close cases that stump the local police.&lt;/p&gt;
+			&lt;p&gt;Kennedy was a very popular character who made appearances in over 150 short stories published between 1910 and 1935, many of which were later repurposed as novels or themed collections.&lt;/p&gt;
 		</meta>
 		<dc:language>en-GB</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/2454</dc:source>
 		<dc:source>https://www.google.com/books/edition/The_Silent_Bullet/Upg9AQAAMAAJ</dc:source>
-		<meta property="schema:wordCount">WORD_COUNT</meta>
-		<meta property="schema:educationalLevel">READING_EASE</meta>
+		<meta property="schema:wordCount">89709</meta>
+		<meta property="schema:educationalLevel">72.97</meta>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
 		<meta property="rdf:type" refines="#vcs-repository">http://schema.org/SoftwareSourceCode</meta>
 		<link href="https://github.com/standardebooks/arthur-b-reeve_craig-kennedy-stories" refines="#vcs-repository" rel="schema:codeRepository"/>
@@ -73,7 +75,7 @@
 		<meta property="role" refines="#author" scheme="marc:relators">aut</meta>
 		<dc:contributor id="artist">Georgia O’Keeffe</dc:contributor>
 		<meta property="file-as" refines="#artist">O’Keeffe, Georgia</meta>
-		<meta property="schema:alternateName" refines="#artist">Georgia Totto O'Keeffe</meta>
+		<meta property="schema:alternateName" refines="#artist">Georgia Totto O’Keeffe</meta>
 		<link href="https://en.wikipedia.org/wiki/Georgia_O%27Keeffe" refines="#artist" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n79148946.html" refines="#artist" rel="schema:sameAs"/>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
