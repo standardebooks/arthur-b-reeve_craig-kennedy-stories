@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <se-lint-ignore>
-	<file path="chapter-2.xhtml">
+	<file path="the-scientific-cracksman.xhtml">
 		<ignore code="y-022">
 			<reason>Text is as-is to emphasize rapid-fire speech.</reason>
 		</ignore>
