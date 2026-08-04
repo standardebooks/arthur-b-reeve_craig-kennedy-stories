@@ -53,7 +53,7 @@
 		<meta id="collection-2-entry-1" property="schema:hasPart" refines="#collection-2">schema:hasPart</meta>
 		<meta property="rdf:type" refines="#collection-2-entry-1">http://schema.org/CreativeWork</meta>
 		<meta property="schema:name" refines="#collection-2-entry-1">The Silent Bullet</meta>
-		<dc:abstract>A collection of short stories starring Craig Kennedy, scientific detective.</dc:abstract>
+		<meta property="schema:abstract">A collection of short stories starring Craig Kennedy, scientific detective.</meta>
 		<dc:description>
 			&lt;p&gt;&lt;a href="https://standardebooks.org/collections/craig-kennedy"&gt;Craig Kennedy&lt;/a&gt; is not just a highly intelligent chemist and scientist—he’s also a detective for hire who uses his training and laboratory full of advanced gadgets to solve crimes.&lt;/p&gt;
 			&lt;p&gt;Much like his predecessor, &lt;a href="https://standardebooks.org/collections/sherlock-holmes"&gt;Sherlock Holmes&lt;/a&gt;, Kennedy’s stories are narrated by his faithful sidekick: newspaper reporter Walter Jameson. Together they travel New York and the world to use the power of science and technology to close cases that stump the local police.&lt;/p&gt;
