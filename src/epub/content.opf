@@ -31,15 +31,15 @@
 		<dc:title id="title">Craig Kennedy Stories</dc:title>
 		<meta property="file-as" refines="#title">Craig Kennedy Stories</meta>
 		<dc:subject id="subject-1">New York (N.Y.)--Fiction</dc:subject>
-		<dc:subject id="subject-2">Detective and mystery stories, American</dc:subject>
-		<dc:subject id="subject-3">Chemistry teachers--Fiction</dc:subject>
-		<dc:subject id="subject-4">Kennedy, Craig (Fictitious character)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008108377</meta>
+		<dc:subject id="subject-2">Detective and mystery stories, American</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85037262</meta>
+		<dc:subject id="subject-3">Chemistry teachers--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2009118865</meta>
+		<dc:subject id="subject-4">Kennedy, Craig (Fictitious character)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">Unknown</meta>
 		<meta property="schema:genre">Fiction</meta>
